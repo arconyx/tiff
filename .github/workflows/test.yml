@@ -25,4 +25,4 @@ jobs:
                   restore-prefixes-first-match: nix-${{ runner.os }}-
 
             - name: Build site
-              run: nix build --print-build-logs
+              run: nix build --print-build-logs --show-trace
